@@ -18,7 +18,7 @@ text { font-family: ${FONTE} }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important } .traco { stroke-dashoffset: 0 } }
 </style><text class="nome" x="0" y="50">Henrique Baptista</text>
 <line class="traco" x1="3" y1="72" x2="77" y2="72"/>
-<text class="cargo" x="0" y="108"><tspan style="font-size:20px;fill:${t.apagado}">AI Engineer</tspan><tspan dx="12" style="font-size:20px;fill:${t.sep}">/</tspan><tspan dx="12" style="font-family:${MONO};font-size:15px;fill:${t.destaque}">LLM-as-Judge · Evals · ASR · Product Engineer</tspan></text></svg>`;
+<text class="cargo" x="0" y="108"><tspan style="font-size:20px;fill:${t.apagado}">AI Engineer</tspan><tspan dx="12" style="font-size:20px;fill:${t.sep}">/</tspan><tspan dx="12" style="font-family:${MONO};font-size:15px;fill:${t.destaque}">AI agents · Full-stack software · Voice AI</tspan></text></svg>`;
 const ICONES = {
   site: '<circle cx="8" cy="8" r="6.5"/><ellipse cx="8" cy="8" rx="2.8" ry="6.5"/><path d="M1.5 8h13"/>',
   linkedin: '<rect x="1.5" y="1.5" width="13" height="13" rx="2.5"/><path d="M5 7.2v4.3M5 4.7v.1M8 11.5V7.2m0 2.3c0-1.6 3.4-2.3 3.4.4v1.6"/>',
