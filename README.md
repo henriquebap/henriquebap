@@ -14,6 +14,16 @@
 
 Hi, I'm Henrique, an AI Engineer in São Paulo. AI is where I go deepest: agents, evals and voice. Around it I build the whole product: database, backend, interface, deploy and support.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henriquebap/henriquebap/output/atividade-dark.svg" />
+  <img src="https://raw.githubusercontent.com/henriquebap/henriquebap/output/atividade-light.svg" alt="Country, on GitHub since, contributions, current and longest streak, repositories worked on, contributions per year and languages" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henriquebap/henriquebap/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/henriquebap/henriquebap/output/snake-light.svg" alt="Snake eating the contribution graph" width="100%" />
+</picture>
+
 ## What I can build
 
 - **AI engineering:** agents with tools, memory and a harness that keeps them under control; hybrid search with sources; evals with LLM-as-Judge calibrated against human labels; voice AI, from streaming speech recognition to structured data.
@@ -54,13 +64,3 @@ More in [ai-portfolio](https://github.com/henriquebap/ai-portfolio).
 | **ML** | PyTorch · scikit-learn · XGBoost · Hugging Face · YOLO |
 | **Software** | Python · FastAPI · TypeScript · Next.js · React · Swift / SwiftUI |
 | **Data and infra** | Postgres / Supabase · Docker · AWS (S3, EC2) · Railway · GitHub Actions · Sentry |
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henriquebap/henriquebap/output/atividade-dark.svg" />
-  <img src="https://raw.githubusercontent.com/henriquebap/henriquebap/output/atividade-light.svg" alt="Country, on GitHub since, contributions, current and longest streak, repositories worked on, contributions per year and languages" width="100%" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/henriquebap/henriquebap/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/henriquebap/henriquebap/output/snake-light.svg" alt="Snake eating the contribution graph" width="100%" />
-</picture>
