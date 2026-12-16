@@ -16,7 +16,7 @@ Hi, I'm Henrique, an AI Engineer in São Paulo. AI is where I go deepest: agents
 
 ## What I can build
 
-- **AI engineering:** agents with tools, memory and a harness that keeps them under control; hybrid search with sources; evals with LLM-as-Judge and regression gates; voice AI, from streaming speech recognition to structured data.
+- **AI engineering:** agents with tools, memory and a harness that keeps them under control; hybrid search with sources; evals with LLM-as-Judge calibrated against human labels; voice AI, from streaming speech recognition to structured data.
 - **Software engineering:** full-stack products with auth, roles and billing; multi-tenant systems with each company's data isolated in the database; integrations with WhatsApp, Telegram and marketplaces; native Mac apps.
 - **Solutions for companies:** I talk to the people who will use it, design and build the system, migrate the data from the old one, train the team and support it.
 
@@ -25,7 +25,6 @@ Hi, I'm Henrique, an AI Engineer in São Paulo. AI is where I go deepest: agents
 | Project | What it is | Built with |
 |---|---|---|
 | **[WordinAI](https://wordinai.com)** | Live SaaS that turns long audio into documents with sources. A deep agent with subagents and memory, hybrid search and billing. Built solo. | LangGraph / deepagents, Next.js, pgvector, Whisper |
-| **[Agent Harness Lab](https://github.com/henriquebap/agent-harness-lab)** | A support agent built without a framework: tool loop, memory, traces, golden set, calibrated judge and a regression gate. | Python, Claude API, SQLite |
 | **[Medical AI](https://henriquebap.com/sobre#medical-asr)** | Speech recognition benchmarks on clinical audio and LLM-as-Judge evaluators in production, at VOA Health. | Python, LangSmith, Whisper, Argilla |
 
 ## Products and software
