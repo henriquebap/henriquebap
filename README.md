@@ -26,7 +26,7 @@ Hi, I'm Henrique, an AI Engineer in São Paulo. AI is where I go deepest: agents
 
 ## What I can build
 
-- **AI engineering:** agents with tools, memory and a harness that keeps them under control; hybrid search with sources; evals with LLM-as-Judge calibrated against human labels; voice AI, from streaming speech recognition to structured data.
+- **AI engineering:** agents with tools, memory and a harness that keeps them under control; hybrid search with sources; evals with golden sets and LLM-as-Judge checked against human labels; agent tracing that never stores message content; voice AI, from ASR benchmarks to on-device dictation.
 - **Software engineering:** full-stack products with auth, roles and billing; multi-tenant systems with each company's data isolated in the database; integrations with WhatsApp, Telegram and marketplaces; native Mac apps.
 - **Solutions for companies:** I talk to the people who will use it, design and build the system, migrate the data from the old one, train the team and support it.
 
@@ -35,7 +35,7 @@ Hi, I'm Henrique, an AI Engineer in São Paulo. AI is where I go deepest: agents
 | Project | What it is | Built with |
 |---|---|---|
 | **[WordinAI](https://wordinai.com)** | Live SaaS that turns long audio into documents with sources. A deep agent with subagents and memory, hybrid search and billing. Built solo. | LangGraph / deepagents, Next.js, pgvector, Whisper |
-| **[Medical AI](https://henriquebap.com/sobre#medical-asr)** | Speech recognition benchmarks on clinical audio and LLM-as-Judge evaluators in production, at VOA Health. | Python, LangSmith, Whisper, Argilla |
+| **[Medical AI](https://henriquebap.com/sobre#medical-asr)** | Speech recognition benchmarks on clinical audio, with a medication-name error rate, and LLM-as-Judge evaluators checked against human labels, at VOA Health. | Python, LangSmith, Whisper, Argilla |
 
 ## Products and software
 
@@ -60,7 +60,7 @@ More in [ai-portfolio](https://github.com/henriquebap/ai-portfolio).
 
 | Area | Tools |
 |---|---|
-| **AI** | Claude API · OpenAI Agents SDK · LangGraph / deepagents · MCP · LangSmith · pgvector · Whisper |
+| **AI** | Claude API · OpenAI Agents SDK · LangGraph / deepagents · LangSmith · Langfuse · pgvector · Whisper |
 | **ML** | PyTorch · scikit-learn · XGBoost · Hugging Face · YOLO |
 | **Software** | Python · FastAPI · TypeScript · Next.js · React · Swift / SwiftUI |
 | **Data and infra** | Postgres / Supabase · Docker · AWS (S3, EC2) · Railway · GitHub Actions · Sentry |
